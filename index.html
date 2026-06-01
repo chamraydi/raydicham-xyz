@@ -410,8 +410,8 @@ section { padding:96px 48px; }
   color:var(--ink-muted); margin-bottom:5px;
   display:flex; gap:8px; flex-wrap:wrap;
 }
-.project-name { font-family:var(--serif); font-size:20px; font-weight:700; letter-spacing:-0.02em; color:var(--ink); margin-bottom:3px; }
-.project-role { font-size:11px; color:var(--ink-soft); }
+.project-name { font-family:var(--serif); font-size:20px; font-weight:700; letter-spacing:-0.02em; color:#f7f4ee; margin-bottom:3px; }
+.project-role { font-size:11px; color:#a5a19c; }
 .project-link {
   position:absolute; top:18px; right:18px;
   width:32px; height:32px;
@@ -431,7 +431,7 @@ section { padding:96px 48px; }
 /* ── CASE STUDY ── */
 .case-section {
   background:var(--ink); color:var(--cream);
-  border-radius:36px; margin:0 24px; padding:80px 64px;
+  border-radius:36px; margin:0 48px; padding:80px 64px;
 }
 .case-section .section-tag { color:rgba(247,244,238,0.4); }
 .case-section .section-tag::before { background:rgba(247,244,238,0.4); }
@@ -490,7 +490,7 @@ section { padding:96px 48px; }
 .brand-tag:hover { background:var(--ink); color:var(--cream); border-color:var(--ink); }
 
 /* ── BIO / TIMELINE ── */
-.bio-section { display:grid; grid-template-columns:1.2fr 1fr; gap:80px; align-items:center; }
+.bio-section { display:grid; grid-template-columns:1fr 1.2fr; gap:80px; align-items:center; }
 .bio-big {
   font-family:var(--serif); font-size:clamp(22px,2.5vw,36px);
   font-weight:400; line-height:1.35; letter-spacing:-0.01em;
@@ -500,7 +500,7 @@ section { padding:96px 48px; }
 .bio-big em { font-style:italic; font-weight:300; }
 .bio-body { font-size:13px; line-height:1.9; color:var(--ink-soft); margin-bottom:20px; }
 .bio-right { display:flex; flex-direction:column; }
-.timeline-item { display:grid; grid-template-columns:78px 1fr; gap:16px; padding:20px 0; border-bottom:1px solid var(--cream-deep); }
+.timeline-item { display:grid; grid-template-columns:190px 1fr; gap:16px; padding:20px 0; border-bottom:1px solid var(--cream-deep); }
 .timeline-year { font-size:10px; letter-spacing:0.08em; color:var(--ink-muted); padding-top:3px; }
 .timeline-title { font-family:var(--serif); font-size:15px; font-weight:700; color:var(--ink); margin-bottom:3px; }
 .timeline-sub { font-size:11px; color:var(--ink-soft); }
@@ -661,6 +661,146 @@ footer a:hover { color:var(--ink); }
   margin-bottom: 14px;
 }
 
+.project-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: 22px;
+}
+.project-media img,
+.project-media video {
+  width: 100%; height: 100%;
+  object-fit: cover; display: block;
+  transition: transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+.project-card:hover .project-media img,
+.project-card:hover .project-media video {
+  transform: scale(1.04);
+}
+.project-overlay {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.90) 0%,
+    rgba(26,25,23,0.18) 65%,
+    transparent 100%
+  );
+  border-radius: 22px;
+  pointer-events: none;
+}
+.visual-label { z-index: 2; }
+.project-inner { z-index: 2; }
+.project-link  { z-index: 2; }
+
+.project-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: 22px;
+}
+.project-media img,
+.project-media video {
+  width: 100%; height: 100%;
+  object-fit: cover; display: block;
+  transition: transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+.project-card:hover .project-media img,
+.project-card:hover .project-media video {
+  transform: scale(1.04);
+}
+.project-overlay {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(26,25,23,0.72) 0%,
+    rgba(26,25,23,0.18) 55%,
+    transparent 100%
+  );
+  border-radius: 22px;
+  pointer-events: none;
+}
+.visual-label { z-index: 2; }
+.project-inner { z-index: 2; }
+.project-link  { z-index: 2; }
+
+
+.brands-section {
+  padding: 120px 5vw;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.brands-header {
+  max-width: 700px;
+  margin-bottom: 64px;
+}
+
+.brands-header .eyebrow {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  opacity: 0.6;
+  margin-bottom: 16px;
+}
+
+.brands-header h2 {
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  line-height: 0.95;
+  margin-bottom: 16px;
+}
+
+.brands-header p {
+  font-size: 1rem;
+  opacity: 0.7;
+  max-width: 500px;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.brands-grid img {
+  width: 100%;
+  max-width: 110px;
+  height: 40px;
+  object-fit: contain;
+  margin: 0 auto;
+  display: block;
+
+  opacity: 1;
+  filter: invert(59%) sepia(6%) saturate(350%) hue-rotate(35deg) brightness(91%) contrast(85%);
+  transition: all 0.35s ease;
+  mix-blend-mode: multiply;
+}
+
+.brands-grid img:hover {
+  opacity: 0.9;
+  filter: none;
+  transform: translateY(-4px);
+}
+
+@media (max-width: 900px) {
+  .brands-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .brands-grid img {
+    max-width: 120px;
+  }
+}
 </style>
 </head>
 <body>
@@ -671,7 +811,7 @@ footer a:hover { color:var(--ink); }
   <ul class="nav-links">
     <li><a href="#work">Work</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#process">Process</a></li>
+    <!-- <li><a href="#process">Process</a></li> -->
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a href="mailto:raydicham@gmail.com" class="nav-cta">Get in Touch</a>
@@ -684,7 +824,7 @@ footer a:hover { color:var(--ink); }
   <ul>
     <li><a href="#work"    onclick="closeMobile()">Work</a></li>
     <li><a href="#about"   onclick="closeMobile()">About</a></li>
-    <li><a href="#process" onclick="closeMobile()">Process</a></li>
+     <!-- <li><a href="#process" onclick="closeMobile()">Process</a></li> -->
     <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
   </ul>
   <a href="mailto:raydicham@gmail.com" class="m-cta">Get in Touch</a>
@@ -849,22 +989,35 @@ footer a:hover { color:var(--ink); }
     <div>
       <div class="section-tag">Selected Work</div>
       <h2 class="work-headline">Brands <em>built</em><br>from the ground up.</h2>
+
     </div>
-    <a href="https://mantaraystudio.io" class="btn-ghost" style="color:var(--ink-soft);">View all projects</a>
+    <a href="https://mantaraystudio.io" class="btn-ghost" style="color:var(--ink-soft);">WORK WITH ME</a>
   </div>
+
+
   <div class="projects-grid reveal reveal-delay-2">
     <div class="project-card large">
-      <div class="pc-founders" style="position:absolute;inset:0;"><div class="project-bg">FF</div></div>
-      <div class="visual-label">founders-forge.xyz</div>
-      <div class="project-inner">
+      <div class="project-media">
+        <img src="images/projects/project-ff.png" alt="Founders Forge"> 
+        <div style="position:absolute;inset:0;">
+          <div class="project-bg">FF</div>
+        </div>
+      </div>
+      <div class="project-overlay"></div>
+        <div class="visual-label">founders-forge.xyz</div>
+        <div class="project-inner">
         <div class="project-meta"><span>Web Design</span><span>·</span><span>Brand Identity</span></div>
         <div class="project-name">Founders Forge</div>
         <div class="project-role">Full brand + website for a founder-first early-stage accelerator</div>
       </div>
       <a href="https://www.founders-forge.xyz/" class="project-link" target="_blank">↗</a>
     </div>
+
     <div class="project-card small">
-      <div class="pc-plgenesis" style="position:absolute;inset:0;"><div class="project-bg">PL</div></div>
+      <div class="project-media">
+        <img src="images/projects/project-plg.png" alt="PL_Genesis Hackathon">
+      </div>
+      <div class="project-overlay"></div>
       <div class="visual-label">plgenesis.com</div>
       <div class="project-inner">
         <div class="project-meta"><span>UI/UX</span><span>·</span><span>Social Assets</span></div>
@@ -873,8 +1026,12 @@ footer a:hover { color:var(--ink); }
       </div>
       <a href="https://www.plgenesis.com/" class="project-link" target="_blank">↗</a>
     </div>
-    <div class="project-card medium">
-      <div class="pc-stablelab" style="position:absolute;inset:0;"><div class="project-bg">SL</div></div>
+
+    <div class="project-card small">
+      <div class="project-media">
+        <img src="images/projects/project-sl.png" alt="StableLab">
+      </div>
+      <div class="project-overlay"></div>
       <div class="visual-label">StableLab</div>
       <div class="project-inner">
         <div class="project-meta"><span>Brand</span><span>·</span><span>Web Design</span></div>
@@ -883,8 +1040,13 @@ footer a:hover { color:var(--ink); }
       </div>
       <a href="https://x.com/StableLab/media" class="project-link" target="_blank">↗</a>
     </div>
+
+    
     <div class="project-card medium-r">
-      <div class="pc-forse" style="position:absolute;inset:0;"><div class="project-bg">Forse</div></div>
+      <div class="project-media">
+        <img src="images/projects/project-fs.png" alt="Forse">
+      </div>
+      <div class="project-overlay"></div>
       <div class="visual-label">forse.io</div>
       <div class="project-inner">
         <div class="project-meta"><span>Brand Identity</span><span>·</span><span>UI Design</span></div>
@@ -893,18 +1055,31 @@ footer a:hover { color:var(--ink); }
       </div>
       <a href="https://x.com/Forseapp/media" class="project-link" target="_blank">↗</a>
     </div>
+
+
+
+
     <div class="project-card small">
-      <div class="pc-dive" style="position:absolute;inset:0;"><div class="project-bg">↓</div></div>
+      <div class="project-media">
+        <img src="images/projects/project-dt.png" alt="Dive Tioman">
+      </div>
+      <div class="project-overlay"></div>
       <div class="visual-label">divetioman.com</div>
       <div class="project-inner">
-        <div class="project-meta"><span>Web Design</span><span>·</span><span>UX</span></div>
+        <div class="project-meta"><span>Brand</span><span>·</span><span>Web Design</span></div>
         <div class="project-name">Dive Tioman</div>
         <div class="project-role">Diving resort — booking flow & brand refresh</div>
       </div>
       <a href="https://www.divetioman.com/" class="project-link" target="_blank">↗</a>
     </div>
+
+
+    
     <div class="project-card large">
-      <div class="pc-prompt" style="position:absolute;inset:0;"><div class="project-bg">PS</div></div>
+      <div class="project-media">
+        <img src="images/projects/project-ps.png" alt="Prompt Studio">
+      </div>
+      <div class="project-overlay"></div>
       <div class="visual-label">prompt-studio.agency</div>
       <div class="project-inner">
         <div class="project-meta"><span>Agency Brand</span><span>·</span><span>Web Design</span></div>
@@ -914,7 +1089,10 @@ footer a:hover { color:var(--ink); }
       <a href="https://www.prompt-studio.agency/" class="project-link" target="_blank">↗</a>
     </div>
     <div class="project-card full">
-      <div class="pc-mantaray" style="position:absolute;inset:0;"><div class="project-bg">Mantaray Studio</div></div>
+      <div class="project-media">
+        <img src="images/projects/project-ms.png" alt="Prompt Studio">
+      </div>
+      <div class="project-overlay"></div>
       <div class="visual-label">mantaraystudio.io</div>
       <div class="project-inner">
         <div class="project-meta"><span>Studio Brand</span><span>·</span><span>Web Design</span><span>·</span><span>Creative Direction</span></div>
@@ -929,7 +1107,7 @@ footer a:hover { color:var(--ink); }
 <!-- CASE STUDY -->
 <div class="case-section reveal">
   <div class="section-tag">Case Study</div>
-  <h2 class="case-headline">PL Genesis: <em>Frontiers of Collaboration</em> — designing a hackathon that builders actually showed up for.</h2>
+  <h2 class="case-headline">PL Genesis: <em>Frontiers of Collaboration</em>, designing a hackathon that builders actually showed up for.</h2>
   <div class="case-stats">
     <div class="case-stat"><div class="case-stat-num">48h</div><div class="case-stat-label">Hackathon sprint</div></div>
     <div class="case-stat"><div class="case-stat-num">2,475</div><div class="case-stat-label">Web3 builders reached</div></div>
@@ -937,12 +1115,12 @@ footer a:hover { color:var(--ink); }
   </div>
   <div class="case-grid">
     <div>
-      <p class="case-body">PL Genesis asked me to design the full visual identity and digital presence for their flagship hackathon — Frontiers of Collaboration. The brief was broad but the ambition was specific: create an event brand that felt serious enough for protocol engineers and exciting enough to generate organic buzz across the Web3 builder community.</p>
-      <div class="case-highlight">"The brand had to work at every scale — from a single tweet card to a full event stage. One visual system, zero compromises."</div>
+      <p class="case-body">PL Genesis asked me to design the full visual identity and digital presence for their flagship hackathon, Frontiers of Collaboration. The brief was broad but the ambition was specific: create an event brand that felt serious enough for protocol engineers and exciting enough to generate organic buzz across the Web3 builder community.</p>
+      <div class="case-highlight">"The brand had to work at every scale, from a single tweet card to a full event stage. One visual system, zero compromises."</div>
       <p class="case-body">I designed the event identity from the ground up: logo lockup, colour palette, typographic system, and a set of modular social templates that the team could deploy across X without needing a designer for every post.</p>
     </div>
     <div>
-      <p class="case-body">The website became the campaign's anchor — a conversion-focused landing page that communicated the hackathon's scope, prizes, and community ethos without overwhelming first-time visitors. Every section was designed to reduce friction on the path to registration.</p>
+      <p class="case-body">The website became the campaign's anchor, a conversion-focused landing page that communicated the hackathon's scope, prizes, and community ethos without overwhelming first-time visitors. Every section was designed to reduce friction on the path to registration.</p>
       <p class="case-body">Alongside the digital work, I produced a suite of launch assets: announcement graphics, countdown cards, speaker tiles, and post-event recap visuals — all consistent with the core identity.</p>
       <p class="case-body">Working within the Protocol Labs ecosystem taught me how to design for communities where trust is earned incrementally — through legibility, consistency, and a visual language that respects the intelligence of the audience.</p>
     </div>
@@ -950,7 +1128,8 @@ footer a:hover { color:var(--ink); }
 </div>
 
 <!-- PROCESS -->
-<div class="process-section reveal" id="process">
+ 
+<!-- <div class="process-section reveal" id="process">
   <div class="section-tag">How I Work</div>
   <p class="process-headline">Design with <em>intention</em>,<br>not just intuition.</p>
   <div class="process-grid">
@@ -978,25 +1157,31 @@ footer a:hover { color:var(--ink); }
 </div>
 
 <!-- BRANDS -->
+
+
 <section class="brands-section reveal">
   <div class="section-tag" style="justify-content:center;">Brands I've Designed For</div>
   <h2 class="brands-headline">Built for builders.</h2>
   <p class="brands-sub">A selection of companies I've had the privilege of working with.</p>
   <div class="brands-grid">
-    <span class="brand-tag">Protocol Labs</span>
-    <span class="brand-tag">DevSpot</span>
-    <span class="brand-tag">PL Genesis</span>
-    <span class="brand-tag">Founders Forge</span>
-    <span class="brand-tag">StableLab</span>
-    <span class="brand-tag">Forse</span>
-    <span class="brand-tag">Request Network</span>
-    <span class="brand-tag">Play Projects</span>
-    <span class="brand-tag">Dive Tioman</span>
-    <span class="brand-tag">Kuaby</span>
-    <span class="brand-tag">Prompt Studio</span>
-    <span class="brand-tag">QuickSport</span>
-    <span class="brand-tag">SportNivaux Malaysia</span>
-    <span class="brand-tag">Mantaray Studio</span>
+    <img src="images/logos/protocol-labs.svg" alt="Protocol Labs" />
+    <img src="images/logos/devspot.svg" alt="DevSpot" />
+    <img src="images/logos/pl-genesis.svg" alt="PL Genesis" />
+    <img src="images/logos/founders-forge.svg" alt="Founders Forge" />
+    <img src="images/logos/stablelab.svg" alt="StableLab" />
+    <img src="images/logos/forse.svg" alt="Forse" />
+    <img src="images/logos/request-network.svg" alt="Request Network" />
+    <img src="images/logos/play-ventures.svg" alt="Playventures" />
+    <img src="images/logos/dive-tioman.svg" alt="Dive Tioman" />
+    <img src="images/logos/kuaby.svg" alt="Kuaby" />
+    <img src="images/logos/xnocs.svg" alt="Xnocs" />
+    <img src="images/logos/prompt-studio.svg" alt="prompt-studio" />
+    <img src="images/logos/quicksport.svg" alt="quicksport" />
+    <img src="images/logos/sportlicious.svg" alt="sportlicious" />
+    <img src="images/logos/lovepixel.svg" alt="lovepixel" />
+
+
+
   </div>
 </section>
 
@@ -1007,37 +1192,37 @@ footer a:hover { color:var(--ink); }
   <div class="bio-section reveal">
     <div>
       <div class="section-tag">Background</div>
-      <p class="bio-big"><strong>Twelve years of design.</strong> Three studios. One very clear point of view — <em>every brand has a frequency. My job is to find it and amplify it.</em></p>
-      <p class="bio-body">I've spent my career at the intersection of craft and strategy — from shaping digital experiences for global platforms to building visual systems for Web3 protocols and DeFi products. I've spoken at ChainCulture and ETHKL, sharing what I've learned about designing at the frontier of emerging tech.</p>
+      <p class="bio-big"><strong>Twelve years of design.</strong> Three studios. One very clear point of view, <em>every brand has a frequency. My job is to find it and amplify it.</em></p>
+      <p class="bio-body">I've spent my career at the intersection of craft and strategy, from shaping digital experiences for global platforms to building visual systems for Web3 protocols, hackathon, accelerator and data analytical dashboard. I've spoken at ChainCulture and ETHKL, sharing what I've learned about designing at the frontier of emerging tech.</p>
       <p class="bio-body">When I'm not designing, I'm thinking about design.</p>
     </div>
     <div class="bio-right">
       <div class="timeline-item">
-        <div class="timeline-year">2022 →</div>
+        <div class="timeline-year">JANUARY 2026 → Current</div>
         <div>
           <div class="timeline-title">Mantaray Studio</div>
-          <div class="timeline-sub">Founder & Creative Lead — independent studio for brands that move with depth</div>
+          <div class="timeline-sub">CO-FOUNDER</div>
         </div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-year">2023 –</div>
+        <div class="timeline-year">DECEMBER 2025 – MAY 2026</div>
+        <div>
+          <div class="timeline-title">Protocol Labs</div>
+          <div class="timeline-sub">CREATIVE LEAD</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">OCTOBER 2022 – OCTOBER 2025</div>
         <div>
           <div class="timeline-title">StableLab & Forse</div>
-          <div class="timeline-sub">Brand identity, web design and visual systems for two fast-moving DeFi products</div>
+          <div class="timeline-sub">DESIGN LEAD</div>
         </div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-year">2022 –</div>
+        <div class="timeline-year">JANUARY 2017 – OCTOBER 2022</div>
         <div>
-          <div class="timeline-title">Protocol Labs Ecosystem</div>
-          <div class="timeline-sub">Creative lead across PL Genesis, Founders Forge and the early builder group — brand, events, web</div>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-year">2017 – 2022</div>
-        <div>
-          <div class="timeline-title">Global Ed-Tech Platform</div>
-          <div class="timeline-sub">Website & Graphic Designer — 5 years building high-converting digital experiences at global scale across 6 languages</div>
+          <div class="timeline-title">Mindvalley Labs</div>
+          <div class="timeline-sub">WEBSITE & GRAPHIC DESIGNER</div>
         </div>
       </div>
     </div>
@@ -1076,7 +1261,7 @@ footer a:hover { color:var(--ink); }
 <footer>
   <span>© 2026 Raydi Cham. All rights reserved.</span>
   <span>raydicham@gmail.com · +60 16 611 4935</span>
-  <span>Kuala Lumpur, Malaysia</span>
+  <span>Available Worldwide</span>
 </footer>
 
 <script>
