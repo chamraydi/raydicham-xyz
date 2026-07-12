@@ -807,6 +807,92 @@ a.talk-card {
   color: inherit;
   display: flex;
 }
+
+/* ── CASE STUDY PDF CARDS ── */
+.case-study-cards {
+  padding: 64px 48px;
+}
+.cs-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 32px;
+}
+.cs-pdf-card {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  text-decoration: none;
+  display: block;
+  aspect-ratio: 16 / 9;
+  cursor: pointer;
+  transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+.cs-pdf-card:hover {
+  transform: scale(1.012);
+}
+.cs-pdf-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: 22px;
+}
+.cs-pdf-media img {
+  width: 100%; height: 100%;
+  object-fit: cover; display: block;
+  transition: transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+.cs-pdf-card:hover .cs-pdf-media img {
+  transform: scale(1.04);
+}
+/* placeholder colours — remove once image is added */
+.cs-pdf-placeholder {
+  position: absolute; inset: 0;
+}
+.cs-bg-1 { background: linear-gradient(135deg,#E8E4DC,#D4CEBC); }
+.cs-bg-2 { background: linear-gradient(135deg,#D8E8F0,#C4D8E8); }
+.cs-bg-3 { background: linear-gradient(135deg,#D8EEE8,#C4E4DC); }
+
+/* PDF download badge — top right */
+.cs-pdf-badge {
+  position: absolute;
+  top: 18px; right: 18px;
+  z-index: 3;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(247,244,238,0.9);
+  color: var(--ink);
+  border: 1px solid var(--cream-deep);
+  border-radius: 40px;
+  padding: 5px 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.cs-pdf-card:hover .cs-pdf-badge {
+  opacity: 1;
+}
+
+/* make project-inner text cream when over dark overlay */
+.cs-pdf-card .project-name { color: rgba(247,244,238,0.95); }
+.cs-pdf-card .project-role { color: rgba(247,244,238,0.65); }
+.cs-pdf-card .project-meta { color: rgba(247,244,238,0.5); }
+.cs-pdf-card .visual-label { z-index: 2; }
+.cs-pdf-card .project-inner { z-index: 2; }
+
+/* responsive */
+@media(max-width: 768px) {
+  .case-study-cards { padding: 48px 20px; }
+  .cs-cards-grid { grid-template-columns: 1fr; gap: 14px; }
+  .cs-pdf-badge { opacity: 1; }
+}
+@media(max-width: 1024px) {
+  .case-study-cards { padding: 56px 28px; }
+  .cs-cards-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+}
+/* ── END CASE STUDY PDF CARDS ── */
 </style>
 </head>
 <body>
@@ -918,7 +1004,7 @@ a.talk-card {
 
   <!-- top-left meta -->
   <div class="hero-meta-bar">
-    <span class="hero-meta-label">Creative Lead & Designer</span>
+    <span class="hero-meta-label">Creative Lead & Multidisciplinary Designer</span>
     <span class="hero-meta-label">Available Worldwide</span>
   </div>
 
@@ -1197,6 +1283,67 @@ craft whether I'm designing a landing page or an entire brand.
 
 <!-- BRANDS -->
 
+<!-- ══ CASE STUDY PDF CARDS ══ -->
+<div class="case-study-cards reveal">
+
+  <div class="section-tag">More Case Studies</div>
+
+  <div class="cs-cards-grid">
+
+    <!-- CARD 1 — update href, image, title, tags and description -->
+    <a
+      class="cs-pdf-card"
+      href="pdfs/cashi-case-study.pdf"
+      target="_blank"
+      rel="noopener">
+      <div class="cs-pdf-media">
+        <img src="images/projects/thumbnail-cashi.png" alt="Case Study Cashi">      
+      </div>
+      <div class="project-overlay"></div>
+      <div class="visual-label">FINTECH</div>
+      <div class="project-inner">
+        
+      </div>
+      <div class="cs-pdf-badge">↓ PDF</div>
+    </a>
+
+    <!-- CARD 2 -->
+    <a
+      class="cs-pdf-card"
+      href="pdfs/handshake-finance-case.pdf"
+      target="_blank"
+      rel="noopener">
+      <div class="cs-pdf-media">
+        <img src="images/projects/thumbnail-handshake-finance.png" alt="Case Study Handshake Finance">      
+      </div>
+      <div class="project-overlay"></div>
+      <div class="visual-label">FINTECH</div>
+      <div class="project-inner">
+        
+      </div>
+      <div class="cs-pdf-badge">↓ PDF</div>
+    </a>
+
+    <!-- CARD 3 -->
+    <a
+      class="cs-pdf-card"
+      href="pdfs/bjak-case-study.pdf"
+      target="_blank"
+      rel="noopener">
+      <div class="cs-pdf-media">
+        <img src="images/projects/thumbnail-bjak.png" alt="Case Study Handshake Finance">      
+      </div>
+      <div class="project-overlay"></div>
+      <div class="visual-label">INSURANCE</div>
+      <div class="project-inner">
+        
+      </div>
+      <div class="cs-pdf-badge">↓ PDF</div>
+    </a>
+
+  </div>
+</div>
+<!-- ══ END CASE STUDY PDF CARDS ══ -->
 
 <section class="brands-section reveal">
   <div class="section-tag" style="justify-content:center;">Brands I've Designed For</div>
@@ -1233,7 +1380,7 @@ craft whether I'm designing a landing page or an entire brand.
   <div class="bio-section reveal">
     <div>
       <div class="section-tag">Background</div>
-      <p class="bio-big"><strong>Twelve years of design.</strong> Three studios. One very clear point of view, <em>every brand has a frequency. My job is to find it and amplify it.</em></p>
+      <p class="bio-big"><strong>Nine years of design.</strong> Three studios. One very clear point of view, <em>every brand has a frequency. My job is to find it and amplify it.</em></p>
       <p class="bio-body">I've spent my career at the intersection of craft and strategy, from shaping digital experiences for global platforms to building visual systems for Web3 protocols, hackathon, accelerator, hospitality, and data analytical dashboard. I've spoken at ChainCulture and ETHKL, sharing what I've learned about designing at the frontier of emerging tech.</p>
       <p class="bio-body">When I'm not designing, I'm thinking about design or 🏃🏽‍➡️⛰️☕️.</p>
     </div>
@@ -1276,14 +1423,14 @@ craft whether I'm designing a landing page or an entire brand.
         <div class="talk-event">ChainCulture</div>
         <div class="talk-title">All Things Design, Done by One</div>
       </div>
-      <div class="talk-year">25</div>
+      <div class="talk-year">2025</div>
     </a>
     <a class="talk-card" href="https://www.youtube.com/watch?v=zriUQcbjS3g" target="_blank" rel="noopener">
       <div>
         <div class="talk-event">ETHKL</div>
         <div class="talk-title">As Good As Web2: Designing Better UI/UX in Web3</div>
       </div>
-      <div class="talk-year">24</div>
+      <div class="talk-year">2024</div>
     </a>
   </div>
 </section>
