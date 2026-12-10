@@ -986,6 +986,26 @@ a.talk-card {
   .cs-cards-grid { scroll-behavior: auto; }
 }
 /* ── END CASE STUDY PDF CARDS ── */
+
+/* ── CAMPAIGNS TEASER ── */
+.campaigns-teaser {
+  margin:0 48px 64px; padding:56px 64px; border-radius:36px;
+  background:var(--cream-mid); display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:end;
+}
+.campaigns-teaser h2 {
+  font-family:var(--serif); font-size:clamp(28px,3.5vw,50px); font-weight:700;
+  letter-spacing:-0.02em; line-height:1.05; color:var(--ink);
+}
+.campaigns-teaser h2 em { font-style:italic; font-weight:300; }
+.campaigns-teaser p { font-size:13px; line-height:1.9; color:var(--ink-soft); margin-bottom:24px; }
+.campaigns-teaser .teaser-btn {
+  display:inline-block; font-size:11px; letter-spacing:0.07em; text-transform:uppercase;
+  background:var(--ink); color:var(--cream); text-decoration:none; padding:12px 26px; border-radius:40px;
+  transition:background var(--ease);
+}
+.campaigns-teaser .teaser-btn:hover { background:var(--ink-soft); }
+@media(max-width:1024px){ .campaigns-teaser { margin:0 10px 48px; padding:48px 40px; } }
+@media(max-width:768px){ .campaigns-teaser { grid-template-columns:1fr; gap:20px; padding:40px 20px; border-radius:24px; } }
 </style>
 </head>
 <body>
@@ -994,6 +1014,7 @@ a.talk-card {
 <nav>
   <ul class="nav-links">
     <li><a href="#work">Work</a></li>
+    <li><a href="/campaigns">Campaigns</a></li>
     <li><a href="#about">About</a></li>
     <!-- <li><a href="#process">Process</a></li> -->
     <li><a href="#contact">Contact</a></li>
@@ -1007,6 +1028,7 @@ a.talk-card {
 <div class="mobile-menu" id="mobileMenu">
   <ul>
     <li><a href="#work"    onclick="closeMobile()">Work</a></li>
+    <li><a href="/campaigns" onclick="closeMobile()">Campaigns</a></li>
     <li><a href="#about"   onclick="closeMobile()">About</a></li>
      <!-- <li><a href="#process" onclick="closeMobile()">Process</a></li> -->
     <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
@@ -1299,6 +1321,18 @@ craft whether I'm designing a landing page or an entire brand.
     </div>
   </div>
 </section>
+
+<!-- CAMPAIGNS TEASER -->
+<div class="campaigns-teaser reveal">
+  <div>
+    <div class="section-tag">Ad Campaigns</div>
+    <h2>Live campaigns, <em>and the story behind the numbers.</em></h2>
+  </div>
+  <div>
+    <p>Registration drives, lead-gen landing pages and launch films for PL Genesis, Qualitas Health, KL Climbing Week and Founders Forge, each with the goal, the creative decisions and the results.</p>
+    <a href="/campaigns" class="teaser-btn">See the campaigns →</a>
+  </div>
+</div>
 
 <!-- CASE STUDY -->
 <div class="case-section reveal">
