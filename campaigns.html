@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ad Campaigns — Raydi Cham</title>
+<meta name="description" content="Live ad campaigns and launch work by Raydi Cham, with the goal, creative approach and results behind each one.">
+<meta name="author" content="Raydi Cham">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://raydicham.xyz/campaigns">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/favicon-180.png?v=2">
+<meta property="og:title" content="Ad Campaigns — Raydi Cham">
+<meta property="og:description" content="Live ad campaigns and launch work by Raydi Cham, with the goal, creative approach and results behind each one.">
+<meta property="og:image" content="https://raydicham.xyz/images/preview.jpg">
+<meta property="og:url" content="https://raydicham.xyz/campaigns">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ad Campaigns — Raydi Cham">
+<meta name="twitter:description" content="Live ad campaigns and launch work by Raydi Cham, with the goal, creative approach and results behind each one.">
+<meta name="twitter:image" content="https://raydicham.xyz/images/preview.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #F7F4EE;
+  --cream-mid: #EDE9E0;
+  --cream-deep: #DDD8CC;
+  --ink: #1A1917;
+  --ink-soft: #4A4740;
+  --ink-muted: #8A8680;
+  --sage: #A8B5A0;
+  --sage-light: #D4DDD0;
+  --blush: #D9B8B0;
+  --blush-light: #EDD8D2;
+  --sky: #B0C4D4;
+  --sky-light: #D8E6EF;
+  --sand: #C8B898;
+  --sand-light: #E4D8C4;
+  --serif: 'Inria Serif', Georgia, serif;
+  --mono: 'IBM Plex Mono', monospace;
+  --ease: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0; z-index: 200;
+  padding: 18px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(247,244,238,0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(26,25,23,0.06);
+}
+.nav-logo {
+  font-family: var(--serif);
+  font-size: 17px; font-weight: 700;
+  color: var(--ink); text-decoration: none;
+  letter-spacing: -0.02em;
+}
+.nav-links { display: flex; gap: 32px; list-style: none; }
+.nav-links a {
+  font-family: var(--mono); font-size: 11px;
+  color: var(--ink-soft); text-decoration: none;
+  letter-spacing: 0.10em; text-transform: uppercase;
+  transition: color var(--ease);
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-cta {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.07em; text-transform: uppercase;
+  color: var(--ink); text-decoration: none;
+  border: 1px solid var(--ink); padding: 7px 18px;
+  border-radius: 40px;
+  transition: background var(--ease), color var(--ease);
+}
+.nav-cta:hover { background: var(--ink); color: var(--cream); }
+.nav-hamburger {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; padding: 4px; background: none; border: none;
+}
+.nav-hamburger span { display:block; width:22px; height:1.5px; background:var(--ink); transition:var(--ease); }
+.mobile-menu {
+  display: none; position: fixed;
+  top: 60px; left: 0; right: 0;
+  background: rgba(247,244,238,0.97);
+  backdrop-filter: blur(14px);
+  z-index: 199; padding: 28px 24px 36px;
+  border-bottom: 1px solid var(--cream-deep);
+}
+.mobile-menu.open { display: block; }
+.mobile-menu ul { list-style: none; }
+.mobile-menu li { border-bottom: 1px solid var(--cream-deep); }
+.mobile-menu a {
+  display:block; font-family:var(--serif);
+  font-size: 26px; font-weight: 700;
+  color: var(--ink); text-decoration: none;
+  padding: 14px 0; transition: color var(--ease);
+}
+.mobile-menu a:hover { color: var(--ink-soft); }
+.mobile-menu .m-cta {
+  margin-top: 24px; display: inline-block;
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.07em; text-transform: uppercase;
+  background: var(--ink); color: var(--cream);
+  padding: 12px 26px; border-radius: 40px; text-decoration: none;
+}
+/* ── SCROLL REVEAL (shuttle transitions) ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.75s cubic-bezier(0.25,0.46,0.45,0.94),
+              transform 0.75s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+/* ── SECTIONS ── */
+section { padding:96px 48px; }
+.section-tag {
+  font-family:var(--mono); font-size:10px;
+  letter-spacing:0.16em; text-transform:uppercase;
+  color:var(--ink-muted); margin-bottom:18px;
+  display:flex; align-items:center; gap:10px;
+}
+.section-tag::before { content:''; width:22px; height:1px; background:var(--ink-muted); }
+
+/* ── CONTACT ── */
+.contact-section {
+  background:var(--ink); color:var(--cream);
+  border-radius:36px; margin:0 24px 64px;
+  padding:80px 64px; text-align:center;
+}
+.contact-headline {
+  font-family:var(--serif); font-size:clamp(40px,5.5vw,84px);
+  font-weight:700; letter-spacing:-0.04em; line-height:0.9;
+  color:var(--cream); margin-bottom:20px;
+}
+.contact-headline em { font-style:italic; font-weight:300; opacity:0.5; }
+.contact-sub { font-size:13px; color:rgba(247,244,238,0.5); margin-bottom:40px; max-width:360px; margin-left:auto; margin-right:auto; }
+.contact-links { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+.contact-btn {
+  font-family:var(--mono); font-size:11px; letter-spacing:0.07em;
+  text-transform:uppercase; text-decoration:none; padding:12px 26px;
+  border-radius:40px; transition:background var(--ease), color var(--ease);
+}
+.contact-btn.light { background:var(--cream); color:var(--ink); }
+.contact-btn.light:hover { background:var(--cream-mid); }
+.contact-btn.outline { border:1px solid rgba(247,244,238,0.22); color:var(--cream); }
+.contact-btn.outline:hover { background:rgba(247,244,238,0.1); }
+
+/* ── FOOTER ── */
+footer {
+  padding:32px 48px; display:flex;
+  justify-content:space-between; align-items:center;
+  font-size:11px; color:var(--ink-muted);
+  letter-spacing:0.06em; flex-wrap:wrap; gap:10px;
+}
+footer a { color:var(--ink-muted); text-decoration:none; }
+footer a:hover { color:var(--ink); }
+.divider { height:1px; background:var(--cream-deep); margin:0 48px; }
+
+/* ── CAMPAIGNS PAGE ── */
+.nav-logo { margin-right:auto; padding-right:32px; }
+.c-hero { padding:160px 48px 56px; max-width:1200px; margin:0 auto; }
+.c-title {
+  font-family:var(--serif); font-size:clamp(40px,6vw,92px);
+  font-weight:700; letter-spacing:-0.04em; line-height:0.95;
+  color:var(--ink); margin-bottom:28px; max-width:900px;
+}
+.c-title em { font-style:italic; font-weight:300; color:var(--ink-soft); }
+.c-intro { font-size:13px; line-height:1.9; color:var(--ink-soft); max-width:560px; }
+.c-index { display:flex; flex-wrap:wrap; gap:10px; margin-top:36px; }
+.c-index a {
+  font-size:11px; letter-spacing:0.07em; text-transform:uppercase;
+  color:var(--ink); text-decoration:none; border:1px solid var(--cream-deep);
+  background:white; padding:7px 16px; border-radius:40px; transition:background var(--ease), color var(--ease);
+}
+.c-index a:hover { background:var(--ink); color:var(--cream); }
+
+.campaign { max-width:1200px; margin:0 auto; padding:64px 48px; border-top:1px solid var(--cream-deep); scroll-margin-top:70px; }
+.campaign-grid { display:grid; grid-template-columns:1.15fr 1fr; gap:56px; align-items:start; }
+.campaign.flip .campaign-media { order:2; }
+.campaign-media { position:sticky; top:96px; border-radius:22px; overflow:hidden; background:var(--ink); aspect-ratio:16/10; }
+.campaign-media img, .campaign-media video { width:100%; height:100%; object-fit:cover; display:block; }
+.c-num { font-family:var(--serif); font-size:15px; color:var(--ink-muted); margin-bottom:6px; }
+.c-tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+.c-tags span {
+  font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft);
+  border:1px solid var(--cream-deep); background:white; border-radius:20px; padding:3px 10px;
+}
+.c-name { font-family:var(--serif); font-size:clamp(28px,3vw,42px); font-weight:700; letter-spacing:-0.02em; line-height:1.05; margin-bottom:10px; }
+.c-oneliner { font-family:var(--serif); font-size:18px; font-style:italic; color:var(--ink-soft); line-height:1.45; margin-bottom:28px; }
+.c-block { padding:16px 0; border-top:1px solid var(--cream-deep); display:grid; grid-template-columns:110px 1fr; gap:16px; }
+.c-label { font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-muted); padding-top:3px; }
+.c-text { font-size:13px; line-height:1.85; color:var(--ink-soft); }
+.c-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--cream-deep); border-radius:16px; overflow:hidden; margin:24px 0 8px; }
+.c-stat { background:white; padding:20px 14px; text-align:center; }
+.c-stat-num { font-family:var(--serif); font-size:32px; font-weight:700; line-height:1; color:var(--ink); margin-bottom:6px; }
+.c-stat-label { font-size:10px; letter-spacing:0.06em; color:var(--ink-muted); line-height:1.4; }
+.c-onrequest {
+  margin:24px 0 8px; padding:18px 20px; border-radius:16px; background:var(--cream-mid);
+  font-size:12px; line-height:1.7; color:var(--ink-soft);
+}
+.c-onrequest strong { color:var(--ink); font-weight:500; }
+.c-links { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+.c-btn {
+  font-size:11px; letter-spacing:0.07em; text-transform:uppercase; text-decoration:none;
+  padding:10px 20px; border-radius:40px; transition:background var(--ease), color var(--ease);
+}
+.c-btn.dark { background:var(--ink); color:var(--cream); }
+.c-btn.dark:hover { background:var(--ink-soft); }
+.c-btn.line { border:1px solid var(--ink); color:var(--ink); }
+.c-btn.line:hover { background:var(--ink); color:var(--cream); }
+
+.campaign.no-media .campaign-grid { grid-template-columns:1fr; max-width:760px; }
+/* Landing-page mock (unused) */
+.lp-mock { background:#EEF3F1; height:100%; display:flex; flex-direction:column; }
+.lp-bar { display:flex; gap:6px; padding:12px 14px; background:#DCE5E1; }
+.lp-bar i { width:9px; height:9px; border-radius:50%; background:#B9C7C1; display:block; }
+.lp-body { flex:1; padding:8% 9%; display:flex; flex-direction:column; justify-content:center; gap:16px; }
+.lp-kicker { font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#4F7A6B; }
+.lp-head { font-family:var(--serif); font-size:clamp(20px,2.6vw,34px); font-weight:700; line-height:1.1; color:#18332B; letter-spacing:-0.02em; }
+.lp-ctas { display:flex; gap:8px; flex-wrap:wrap; }
+.lp-ctas span { font-size:10px; letter-spacing:0.06em; text-transform:uppercase; padding:8px 14px; border-radius:30px; }
+.lp-ctas span:first-child { background:#18332B; color:#EEF3F1; }
+.lp-ctas span:last-child { border:1px solid #18332B; color:#18332B; }
+.lp-flow { display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; }
+.lp-flow span { font-size:9px; letter-spacing:0.06em; text-transform:uppercase; color:#4F7A6B; background:white; border-radius:12px; padding:3px 9px; }
+
+@media(max-width:1024px){
+  .c-hero { padding:140px 28px 48px; }
+  .campaign { padding:56px 28px; }
+  .campaign-grid { gap:36px; }
+}
+@media(max-width:768px){
+  nav { padding:14px 18px; }
+  .nav-links,.nav-cta { display:none; }
+  .nav-hamburger { display:flex; }
+  .c-hero { padding:120px 18px 40px; }
+  .campaign { padding:44px 18px; }
+  .campaign-grid { grid-template-columns:1fr; gap:28px; }
+  .campaign.flip .campaign-media { order:0; }
+  .campaign-media { position:relative; top:0; }
+  .campaign-media:has(.lp-mock) { aspect-ratio:auto; }
+  .lp-body { padding:28px 22px; }
+  .c-block { grid-template-columns:1fr; gap:4px; }
+  .c-stats { grid-template-columns:1fr 1fr 1fr; }
+  .c-stat-num { font-size:24px; }
+  .contact-section { margin:0 10px 44px; padding:44px 20px; border-radius:24px; }
+  .contact-headline { font-size:clamp(36px,9vw,58px); }
+  footer { padding:24px 18px; flex-direction:column; text-align:center; gap:6px; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo">Raydi Cham</a>
+  <ul class="nav-links">
+    <li><a href="/#work">Work</a></li>
+    <li><a href="/campaigns">Campaigns</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="mailto:raydicham@gmail.com" class="nav-cta">Get in Touch</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="/#work" onclick="closeMobile()">Work</a></li>
+    <li><a href="/campaigns" onclick="closeMobile()">Campaigns</a></li>
+    <li><a href="/#about" onclick="closeMobile()">About</a></li>
+    <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+  </ul>
+  <a href="mailto:raydicham@gmail.com" class="m-cta">Get in Touch</a>
+</div>
+
+<!-- HERO -->
+<header class="c-hero">
+  <div class="section-tag">Ad Campaigns</div>
+  <h1 class="c-title">Live campaigns, <em>and the story behind the numbers.</em></h1>
+  <p class="c-intro">Every campaign starts with a goal: registrations, enquiries, attention. For each one below: what we set out to do, the creative decisions behind it, and what happened.</p>
+  <div class="c-index" role="navigation" aria-label="Campaigns on this page"><a href="#pl-genesis">PL Genesis</a><a href="#qualitas">Qualitas Health</a><a href="#klcw">KL Climbing Week</a><a href="#founders-forge">Founders Forge</a></div>
+</header>
+
+<!-- CAMPAIGN 01 — PL Genesis: Frontiers of Collaboration -->
+<article class="campaign reveal" id="pl-genesis">
+  <div class="campaign-grid">
+    <div class="campaign-media">
+        <img src="https://www.raydicham.xyz/images/carousel/project-1.png" alt="PL Genesis hackathon key visual — astronaut coding beside robots" loading="lazy">
+    </div>
+    <div>
+      <div class="c-num">01</div>
+      <div class="c-tags"><span>Web3</span><span>Hackathon</span><span>Registration campaign</span><span>X / Social</span></div>
+      <h2 class="c-name">PL Genesis: Frontiers of Collaboration</h2>
+      <p class="c-oneliner">Driving registrations for Protocol Labs’ flagship hackathon, from a single tweet card to the event stage.</p>
+        <div class="c-block"><div class="c-label">Goal</div><div class="c-text">Get Web3 builders to register for the hackathon, with a brand serious enough for protocol engineers and exciting enough to spread organically across the builder community.</div></div>
+        <div class="c-block"><div class="c-label">Approach</div><div class="c-text">One visual system for every touchpoint. A conversion-focused landing page anchored the campaign, with every section designed to reduce friction on the path to registration.</div></div>
+        <div class="c-block"><div class="c-label">Creative</div><div class="c-text">Event identity, modular X templates the team could post without a designer, announcement graphics, countdown cards, speaker tiles and post-event recap visuals.</div></div>
+        <div class="c-block"><div class="c-label">My role</div><div class="c-text">Sole designer: identity, landing page and the full campaign asset suite.</div></div>
+        <div class="c-stats">
+          <div class="c-stat"><div class="c-stat-num">2,475</div><div class="c-stat-label">WEB3 BUILDERS REACHED</div></div>
+          <div class="c-stat"><div class="c-stat-num">USD150K+</div><div class="c-stat-label">PRIZE POOL PROMOTED</div></div>
+          <div class="c-stat"><div class="c-stat-num">1</div><div class="c-stat-label">DESIGNER. ALL OF IT.</div></div>
+        </div>
+        <!-- ADD MORE IF YOU HAVE THEM: registrations, landing page conversion rate, X impressions / engagement rate -->
+        <div class="c-links">
+          <a class="c-btn dark" href="https://www.plgenesis.com/" target="_blank" rel="noopener">Live site ↗</a>
+          <!-- ADD WHEN READY: link to the Meta Ad Library / TikTok / YouTube post for this campaign
+          <a class="c-btn line" href="PASTE-LINK-HERE" target="_blank" rel="noopener">View the ads ↗</a> -->
+        </div>
+    </div>
+  </div>
+</article>
+<!-- CAMPAIGN 02 — Qualitas Health: Corporate Flu Vaccination -->
+<article class="campaign no-media reveal" id="qualitas">
+  <div class="campaign-grid">
+    <div>
+      <div class="c-num">02</div>
+      <div class="c-tags"><span>Healthcare</span><span>B2B</span><span>Lead generation</span><span>Landing page</span></div>
+      <h2 class="c-name">Qualitas Health: Corporate Flu Vaccination</h2>
+      <p class="c-oneliner">A B2B lead-generation landing page that turns HR teams’ planning headaches into corporate enquiries.</p>
+        <div class="c-block"><div class="c-label">Goal</div><div class="c-text">Generate qualified corporate enquiries from HR, People and Operations teams planning staff flu vaccination across Peninsular Malaysia.</div></div>
+        <div class="c-block"><div class="c-label">Insight</div><div class="c-text">For HR, the hard part isn’t the vaccine, it’s the coordination: headcounts, multiple sites and shift teams. The page removes those blockers up front, with no minimum headcount and no confirmed numbers needed to enquire.</div></div>
+        <div class="c-block"><div class="c-label">Approach</div><div class="c-text">A persuasion flow built for a considered B2B decision: pain points, an onsite-vs-self-arranged comparison, a clear four-step process, transparent “from” pricing, FAQ, then the enquiry form.</div></div>
+        <div class="c-block"><div class="c-label">Conversion</div><div class="c-text">Every primary CTA leads to one enquiry form, backed by a pre-filled WhatsApp option and a one-business-day response promise.</div></div>
+        <div class="c-onrequest"><strong>Performance numbers shared on request.</strong> Happy to walk through results on a call.</div>
+        <!-- ADD RESULTS: replace the box above with this when you have numbers you can share:
+        <div class="c-stats">
+          <div class="c-stat"><div class="c-stat-num">0,000</div><div class="c-stat-label">METRIC (e.g. VIEWS)</div></div>
+          <div class="c-stat"><div class="c-stat-num">0.0%</div><div class="c-stat-label">METRIC (e.g. CTR)</div></div>
+          <div class="c-stat"><div class="c-stat-num">000</div><div class="c-stat-label">METRIC (e.g. SIGN-UPS)</div></div>
+        </div> -->
+        <div class="c-links">
+          <a class="c-btn dark" href="https://qualitashealth.com.my/corporate-influenza-vaccination/" target="_blank" rel="noopener">Live landing page ↗</a>
+          <!-- ADD WHEN READY: link to the Meta Ad Library / TikTok / YouTube post for this campaign
+          <a class="c-btn line" href="PASTE-LINK-HERE" target="_blank" rel="noopener">View the ads ↗</a> -->
+        </div>
+    </div>
+  </div>
+</article>
+<!-- CAMPAIGN 03 — KL Climbing Week: Event Recap -->
+<article class="campaign reveal" id="klcw">
+  <div class="campaign-grid">
+    <div class="campaign-media">
+        <video autoplay muted loop playsinline controls preload="metadata" aria-label="KL Climbing Week recap video"><source src="https://framerusercontent.com/assets/lD6XlKvTEn5vNtczCWkoH4Rq1M.mp4" type="video/mp4"></video>
+    </div>
+    <div>
+      <div class="c-num">03</div>
+      <div class="c-tags"><span>Events</span><span>Sports</span><span>Video</span><span>Recap</span></div>
+      <h2 class="c-name">KL Climbing Week: Event Recap</h2>
+      <p class="c-oneliner">A recap film that turns one event into the reason to come back next year.</p>
+        <div class="c-block"><div class="c-label">Goal</div><div class="c-text">Capture the energy of KL Climbing Week, a climbing expo, competition and workshop series, and give the event a hero asset to promote KL Climbing Week 2027.</div></div>
+        <div class="c-block"><div class="c-label">Creative</div><div class="c-text">Short-form recap video, cut for social and used across the event’s web presence.</div></div>
+        <div class="c-block"><div class="c-label">My role</div><div class="c-text">Video, plus UI/UX and web development for the event website.</div></div>
+        <div class="c-onrequest"><strong>Performance numbers shared on request.</strong> Happy to walk through results on a call.</div>
+        <!-- ADD RESULTS: replace the box above with this when you have numbers you can share:
+        <div class="c-stats">
+          <div class="c-stat"><div class="c-stat-num">0,000</div><div class="c-stat-label">METRIC (e.g. VIEWS)</div></div>
+          <div class="c-stat"><div class="c-stat-num">0.0%</div><div class="c-stat-label">METRIC (e.g. CTR)</div></div>
+          <div class="c-stat"><div class="c-stat-num">000</div><div class="c-stat-label">METRIC (e.g. SIGN-UPS)</div></div>
+        </div> -->
+        <div class="c-links">
+          <a class="c-btn dark" href="https://www.klclimbingweek.com/" target="_blank" rel="noopener">Live site ↗</a>
+          <!-- ADD WHEN READY: link to the Meta Ad Library / TikTok / YouTube post for this campaign
+          <a class="c-btn line" href="PASTE-LINK-HERE" target="_blank" rel="noopener">View the ads ↗</a> -->
+        </div>
+    </div>
+  </div>
+</article>
+<!-- CAMPAIGN 04 — Founders Forge: Documentary Trailer -->
+<article class="campaign flip reveal" id="founders-forge">
+  <div class="campaign-grid">
+    <div class="campaign-media">
+        <video autoplay muted loop playsinline controls preload="metadata" aria-label="Founders Forge documentary trailer"><source src="https://www.raydicham.xyz/images/carousel/ff-documentary-trailer-compressed-4.mp4" type="video/mp4"></video>
+    </div>
+    <div>
+      <div class="c-num">04</div>
+      <div class="c-tags"><span>Startups</span><span>Accelerator</span><span>Video</span><span>Documentary</span></div>
+      <h2 class="c-name">Founders Forge: Documentary Trailer</h2>
+      <p class="c-oneliner">Telling a founder-first accelerator’s story through the people inside it.</p>
+        <div class="c-block"><div class="c-label">Goal</div><div class="c-text">Build awareness and credibility for Founders Forge, an early-stage accelerator, with founders and the wider startup community.</div></div>
+        <div class="c-block"><div class="c-label">Creative</div><div class="c-text">Documentary-style trailer, built on the brand identity I designed for Founders Forge.</div></div>
+        <div class="c-block"><div class="c-label">My role</div><div class="c-text">Brand identity, website and the trailer.</div></div>
+        <div class="c-onrequest"><strong>Performance numbers shared on request.</strong> Happy to walk through results on a call.</div>
+        <!-- ADD RESULTS: replace the box above with this when you have numbers you can share:
+        <div class="c-stats">
+          <div class="c-stat"><div class="c-stat-num">0,000</div><div class="c-stat-label">METRIC (e.g. VIEWS)</div></div>
+          <div class="c-stat"><div class="c-stat-num">0.0%</div><div class="c-stat-label">METRIC (e.g. CTR)</div></div>
+          <div class="c-stat"><div class="c-stat-num">000</div><div class="c-stat-label">METRIC (e.g. SIGN-UPS)</div></div>
+        </div> -->
+        <div class="c-links">
+          <a class="c-btn dark" href="https://www.founders-forge.xyz/" target="_blank" rel="noopener">Live site ↗</a>
+          <!-- ADD WHEN READY: link to the Meta Ad Library / TikTok / YouTube post for this campaign
+          <a class="c-btn line" href="PASTE-LINK-HERE" target="_blank" rel="noopener">View the ads ↗</a> -->
+        </div>
+    </div>
+  </div>
+</article>
+
+<!-- CONTACT -->
+<div class="contact-section reveal" id="contact">
+  <h2 class="contact-headline">Let's make<br><em>the next one</em><br>perform.</h2>
+  <p class="contact-sub">Want the full numbers behind these campaigns? I'm happy to walk you through them.</p>
+  <div class="contact-links">
+    <a href="mailto:raydicham@gmail.com" class="contact-btn light">Send an Email</a>
+    <a href="https://www.linkedin.com/in/raydicham" class="contact-btn outline" target="_blank">LinkedIn</a>
+   <!--  <a href="https://mantaraystudio.io" class="contact-btn outline" target="_blank">Mantaray Studio</a> -->
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Raydi Cham. All rights reserved.</span>
+  <span>raydicham@gmail.com · +60 16 611 4935</span>
+  <span>Available Worldwide</span>
+</footer>
+
+<script>
+function closeMobile(){document.getElementById('mobileMenu').classList.remove('open');}
+document.getElementById('hamburger').addEventListener('click',function(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+(function(){
+  var els=document.querySelectorAll('.reveal'); if(!els.length) return;
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('revealed');});return;}
+  var o=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('revealed');o.unobserve(e.target);}});},{threshold:0.08,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){o.observe(e);});
+})();
+</script>
+</body>
+</html>
